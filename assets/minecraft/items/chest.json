@@ -2,12 +2,18 @@
   "model": {
     "type": "minecraft:range_dispatch",
     "property": "minecraft:custom_model_data",
+    "index": 0,
     "entries": [
       {
         "threshold": 1,
         "model": {
-          "type": "minecraft:model",
-          "model": "minecraft:item/grabchest"
+          "type": "minecraft:special",
+          "base": "minecraft:item/grabchest",
+          "model": {
+            "type": "minecraft:chest",
+            "texture": "minecraft:normal",
+            "openness": 0
+          }
         }
       }
     ],
@@ -16,7 +22,8 @@
       "base": "minecraft:item/chest",
       "model": {
         "type": "minecraft:chest",
-        "texture": "minecraft:normal"
+        "texture": "minecraft:normal",
+        "openness": 0
       }
     }
   }
